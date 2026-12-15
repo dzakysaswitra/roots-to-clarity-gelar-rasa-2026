@@ -17,7 +17,13 @@
 
 ## Analytical Architecture
 
-![Roots to Clarity Pipeline Architecture](./assets/roots_architecture.svg)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dzakysaswitra/roots-to-clarity-gelar-rasa-2026/main/assets/roots_architecture_light.svg" />
+  <picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dzakysaswitra/roots-to-clarity-gelar-rasa-2026/main/assets/roots_architecture_light.svg" />
+  <img src="./assets/roots_architecture.svg" alt="Roots to Clarity Pipeline Architecture" />
+</picture>
+</picture>
 
 ---
 
